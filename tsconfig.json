@@ -1,0 +1,39 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src",
+    "outDir": "./dist",
+    // Environment Settings
+    "module": "ES2020",
+    "target": "esnext",
+    "types": [],
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    // Recommended Options
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  },
+  "include": [
+    "src/bai1/**/*",
+    "src/bai2/**/*",
+    "src/bai3/**/*",
+    "src/bai4/**/*",
+    "src/bai5/**/*",
+    "src/bai6/**/*",
+    "src/bai7/**/*",
+    "src/bai8/**/*",
+    "src/bai9/**/*",
+    "src/bai10/**/*"
+  ]
+}
